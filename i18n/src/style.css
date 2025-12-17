@@ -1,0 +1,28 @@
+/* Estilo general para modo oscuro */
+body {
+    transition: background-color 0.3s ease;
+}
+
+.card {
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    border-color: #0d6efd !important;
+}
+
+/* Soporte para RTL (Derecha a Izquierda) */
+[dir="rtl"] .ms-auto {
+    margin-right: auto !important;
+    margin-left: 0 !important;
+}
+
+[dir="rtl"] .navbar-brand {
+    margin-left: 1rem;
+}
+
+/* Ajuste para que las imágenes no se vean mal en RTL */
+[dir="rtl"] .card-img-top {
+    transform: scaleX(1); 
+}
